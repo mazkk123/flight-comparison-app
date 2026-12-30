@@ -1,0 +1,7 @@
+{
+  "route": "LON-BKI",
+  "from": "LHR,LGW,STN,LTN",
+  "to": "BKI",
+  "dep": "2027-05-29",
+  "ret": "2027-06-17"
+}

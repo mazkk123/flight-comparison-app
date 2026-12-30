@@ -12,3 +12,11 @@ Compare flights and airlines between two airports by tax-included price, journey
 The whole app is `index.html`. GitHub Pages publishes it from `main`, so every push updates the site. Prices are the ones seen on the dates shown, not live. Shortlists, plans, notes and prices you add stay in your own browser, never in this repository.
 
 Coastlines and borders: Natural Earth. Cities: [GeoNames](https://www.geonames.org/), CC BY 4.0.
+
+## Price updates
+
+`.github/workflows/prices.yml` runs `scripts/update-prices.mjs` twice a day. It reads Google Flights prices through [SerpApi](https://serpapi.com) for the trip in `trip.json` and saves them to `prices.json` on the `prices` branch, keeping earlier checks. The page loads that file when it opens and every 5 minutes.
+
+- Updates need a repository secret named `SERPAPI_KEY`. Without it, the job does nothing.
+- The Refresh prices button loads the newest saved prices. With a GitHub access key saved in the browser (Actions: Read and write, this repository only), it also starts a new check.
+- To follow a different trip, change `trip.json`.
