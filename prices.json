@@ -1,0 +1,222 @@
+{
+ "checked": "2026-12-30T21:46:00.000Z",
+ "route": "LON-BKI",
+ "dep": "2027-05-29",
+ "ret": "2027-06-17",
+ "flights": [
+  {
+   "code": "CZ",
+   "name": "China Southern",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Gatwick",
+   "out": "11:00",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1830,
+   "stops": 1,
+   "via": "Guangzhou",
+   "bout": "19:20",
+   "barr": "06:30",
+   "bplus": 1,
+   "bmins": 1090,
+   "bstops": 1,
+   "bvia": "Guangzhou",
+   "offers": [
+    {
+     "src": "Opodo",
+     "log": [
+      [
+       "2026-12-30 21:46",
+       508
+      ]
+     ],
+     "price": 508,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
+    }
+   ]
+  },
+  {
+   "code": "CZ",
+   "name": "China Southern",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "22:10",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1160,
+   "stops": 1,
+   "via": "Guangzhou",
+   "bout": "19:20",
+   "barr": "06:30",
+   "bplus": 1,
+   "bmins": 1090,
+   "bstops": 1,
+   "bvia": "Guangzhou",
+   "offers": [
+    {
+     "src": "Opodo",
+     "log": [
+      [
+       "2026-12-30 21:46",
+       545
+      ]
+     ],
+     "price": 545,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
+    }
+   ]
+  },
+  {
+   "code": "CZ",
+   "name": "China Southern",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Gatwick",
+   "out": "11:00",
+   "arr": "18:20",
+   "plus": 1,
+   "mins": 1460,
+   "stops": 1,
+   "via": "Guangzhou",
+   "bout": "19:20",
+   "barr": "06:30",
+   "bplus": 1,
+   "bmins": 1090,
+   "bstops": 1,
+   "bvia": "Guangzhou",
+   "offers": [
+    {
+     "src": "Opodo",
+     "log": [
+      [
+       "2026-12-30 21:46",
+       580
+      ]
+     ],
+     "price": 580,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "China Eastern and China Southern",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Gatwick",
+   "out": "18:00",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1410,
+   "stops": 1,
+   "via": "Shanghai",
+   "bout": "19:20",
+   "barr": "06:30",
+   "bplus": 1,
+   "bmins": 1090,
+   "bstops": 1,
+   "bvia": "Guangzhou",
+   "offers": [
+    {
+     "src": "Opodo",
+     "log": [
+      [
+       "2026-12-30 08:50",
+       631
+      ],
+      [
+       "2026-12-30 21:46",
+       562
+      ]
+     ],
+     "price": 562,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "11:00",
+   "arr": "11:55",
+   "plus": 1,
+   "mins": 1075,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "bout": "19:05",
+   "barr": "05:55",
+   "bplus": 1,
+   "bmins": 1070,
+   "bstops": 1,
+   "bvia": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Opodo",
+     "log": [
+      [
+       "2026-12-30 21:46",
+       873
+      ]
+     ],
+     "price": 873,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "21:35",
+   "arr": "21:35",
+   "plus": 1,
+   "mins": 1020,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "bout": "19:05",
+   "barr": "05:55",
+   "bplus": 1,
+   "bmins": 1070,
+   "bstops": 1,
+   "bvia": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Opodo",
+     "log": [
+      [
+       "2026-12-30 21:46",
+       873
+      ]
+     ],
+     "price": 873,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
+    }
+   ]
+  }
+ ]
+}
