@@ -65,10 +65,10 @@
    "mins": 1160,
    "stops": 1,
    "via": "Guangzhou",
-   "bout": "01:45",
-   "barr": "19:20",
-   "bplus": 0,
-   "bmins": 1475,
+   "bout": "19:20",
+   "barr": "06:30",
+   "bplus": 1,
+   "bmins": 1090,
    "bstops": 1,
    "bvia": "Guangzhou",
    "offers": [
@@ -78,17 +78,13 @@
       [
        "2026-12-30 21:46",
        545
-      ],
-      [
-       "2026-12-31 16:06",
-       512
       ]
      ],
-     "price": 512,
+     "price": 545,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
+     "seen": "2026-12-30",
+     "note": "Regular price, not the Prime member one"
     },
     {
      "src": "Google Flights",
@@ -103,104 +99,6 @@
      "pax": 1,
      "seen": "2026-12-31",
      "note": "Lowest with any return that day"
-    },
-    {
-     "src": "Flightcatchers",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       478
-      ]
-     ],
-     "price": 478,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
-    },
-    {
-     "src": "The Travel House",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       479
-      ]
-     ],
-     "price": 479,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
-    },
-    {
-     "src": "Turna.com",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       727
-      ]
-     ],
-     "price": 727,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
-    },
-    {
-     "src": "Traveasy",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       539
-      ]
-     ],
-     "price": 539,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
-    },
-    {
-     "src": "KILROY",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       522
-      ]
-     ],
-     "price": 522,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
-    },
-    {
-     "src": "Kiwi.com",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       821
-      ]
-     ],
-     "price": 821,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
-    },
-    {
-     "src": "Globehunters",
-     "log": [
-      [
-       "2026-12-31 16:06",
-       1354
-      ]
-     ],
-     "price": 1354,
-     "cur": "GBP",
-     "pax": 1,
-     "seen": "2026-12-31",
-     "note": "Price shown on Google Flights"
     }
    ]
   },
