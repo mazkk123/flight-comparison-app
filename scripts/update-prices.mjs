@@ -64,14 +64,14 @@ if (full && trip.ret) {
   // morning: the cheapest flight. later: the best mix of price and time, an hour being worth about £8
   const t = +p.hour < 12 ? top[0] : [...top].sort((a, b) => a.price + a.f.mins * 8 / 60 - b.price - b.f.mins * 8 / 60)[0];
   try {
-    const backs = list(await ask({ departure_token: t.token })).sort((a, b) => a.price - b.price || a.total_duration - b.total_duration), b = backs[0];
+    const backs = list(await ask({ departure_token: t.token })).sort((a, b) => a.price - b.price || a.total_duration - b.total_duration), b = backs.find(o => { const l = leg(o); return t.f.bout && l.out === t.f.bout && l.arr === t.f.barr; }) || backs[0]; // stay with the return the page shows
     if (b) {
       const l = leg(b);
-      Object.assign(t.f, { bout: l.out, barr: l.arr, bplus: l.plus, bmins: l.mins, bstops: l.stops, bvia: l.via });
+      if (!t.f.bout) Object.assign(t.f, { bout: l.out, barr: l.arr, bplus: l.plus, bmins: l.mins, bstops: l.stops, bvia: l.via });
       if (b.booking_token) {
         const best = new Map();
         for (const o of (await ask({ booking_token: b.booking_token })).booking_options || []) { const s = o.together; if (s?.book_with && s.price > 0 && !(best.get(s.book_with) <= s.price)) best.set(s.book_with, s.price); }
-        for (const [s, v] of best) add(t.f, s, v, 'Price shown on Google Flights');
+        for (const [s, v] of best) add(t.f, s, v, `Seen on Google Flights with the ${l.out} return, landing ${l.arr}`);
       }
     }
   } catch (e) { console.log('Extra details skipped.', e.message); }
