@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T21:46:00.000Z",
+ "checked": "2026-12-31T16:06:22.569Z",
  "route": "LON-BKI",
  "dep": "2027-05-29",
  "ret": "2027-06-17",
@@ -36,6 +36,20 @@
      "pax": 1,
      "seen": "2026-12-30",
      "note": "Regular price, not the Prime member one"
+    },
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       504
+      ]
+     ],
+     "price": 504,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
     }
    ]
   },
@@ -51,10 +65,10 @@
    "mins": 1160,
    "stops": 1,
    "via": "Guangzhou",
-   "bout": "19:20",
-   "barr": "06:30",
-   "bplus": 1,
-   "bmins": 1090,
+   "bout": "01:45",
+   "barr": "19:20",
+   "bplus": 0,
+   "bmins": 1475,
    "bstops": 1,
    "bvia": "Guangzhou",
    "offers": [
@@ -64,13 +78,129 @@
       [
        "2026-12-30 21:46",
        545
+      ],
+      [
+       "2026-12-31 16:06",
+       512
       ]
      ],
-     "price": 545,
+     "price": 512,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2026-12-30",
-     "note": "Regular price, not the Prime member one"
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       539
+      ]
+     ],
+     "price": 539,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    },
+    {
+     "src": "Flightcatchers",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       478
+      ]
+     ],
+     "price": 478,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "The Travel House",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       479
+      ]
+     ],
+     "price": 479,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "Turna.com",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       727
+      ]
+     ],
+     "price": 727,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "Traveasy",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       539
+      ]
+     ],
+     "price": 539,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "KILROY",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       522
+      ]
+     ],
+     "price": 522,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "Kiwi.com",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       821
+      ]
+     ],
+     "price": 821,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
+    },
+    {
+     "src": "Globehunters",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       1354
+      ]
+     ],
+     "price": 1354,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Price shown on Google Flights"
     }
    ]
   },
@@ -106,6 +236,20 @@
      "pax": 1,
      "seen": "2026-12-30",
      "note": "Regular price, not the Prime member one"
+    },
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       504
+      ]
+     ],
+     "price": 504,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
     }
    ]
   },
@@ -180,6 +324,20 @@
      "pax": 1,
      "seen": "2026-12-30",
      "note": "Regular price, not the Prime member one"
+    },
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
     }
    ]
   },
@@ -215,6 +373,600 @@
      "pax": 1,
      "seen": "2026-12-30",
      "note": "Regular price, not the Prime member one"
+    },
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "CZ",
+   "name": "China Southern",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "22:10",
+   "arr": "18:20",
+   "plus": 2,
+   "mins": 2230,
+   "stops": 1,
+   "via": "Guangzhou",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       669
+      ]
+     ],
+     "price": 669,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "11:00",
+   "arr": "14:15",
+   "plus": 1,
+   "mins": 1215,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "11:00",
+   "arr": "15:35",
+   "plus": 1,
+   "mins": 1295,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "11:00",
+   "arr": "17:00",
+   "plus": 1,
+   "mins": 1380,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "11:00",
+   "arr": "18:20",
+   "plus": 1,
+   "mins": 1460,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "21:35",
+   "arr": "22:55",
+   "plus": 1,
+   "mins": 1100,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "21:35",
+   "arr": "23:40",
+   "plus": 1,
+   "mins": 1145,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "21:35",
+   "arr": "00:40",
+   "plus": 2,
+   "mins": 1205,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       830
+      ]
+     ],
+     "price": 830,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "21:35",
+   "arr": "10:45",
+   "plus": 2,
+   "mins": 1810,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       848
+      ]
+     ],
+     "price": 848,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MH",
+   "name": "Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "21:35",
+   "arr": "11:55",
+   "plus": 2,
+   "mins": 1880,
+   "stops": 1,
+   "via": "Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       848
+      ]
+     ],
+     "price": 848,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Hong Kong Express",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "17:00",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1470,
+   "stops": 1,
+   "via": "Hong Kong",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       905
+      ]
+     ],
+     "price": 905,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Hong Kong Express",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "18:20",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1390,
+   "stops": 1,
+   "via": "Hong Kong",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       905
+      ]
+     ],
+     "price": 905,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Hong Kong Express",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "20:15",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1275,
+   "stops": 1,
+   "via": "Hong Kong",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       905
+      ]
+     ],
+     "price": 905,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Hong Kong Express",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "22:15",
+   "arr": "00:30",
+   "plus": 2,
+   "mins": 1155,
+   "stops": 1,
+   "via": "Hong Kong",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       905
+      ]
+     ],
+     "price": 905,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Qatar Airways and Batik Air",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "08:25",
+   "arr": "16:00",
+   "plus": 1,
+   "mins": 1475,
+   "stops": 2,
+   "via": "Doha and Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       958
+      ]
+     ],
+     "price": 958,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Qatar Airways and Batik Air",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "09:00",
+   "arr": "16:00",
+   "plus": 1,
+   "mins": 1440,
+   "stops": 2,
+   "via": "Doha and Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       958
+      ]
+     ],
+     "price": 958,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Qatar Airways and Batik Air",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "09:25",
+   "arr": "16:00",
+   "plus": 1,
+   "mins": 1415,
+   "stops": 2,
+   "via": "Doha and Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       958
+      ]
+     ],
+     "price": 958,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "17:00",
+   "arr": "22:55",
+   "plus": 1,
+   "mins": 1375,
+   "stops": 2,
+   "via": "Hong Kong and Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       960
+      ]
+     ],
+     "price": 960,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "17:00",
+   "arr": "23:40",
+   "plus": 1,
+   "mins": 1420,
+   "stops": 2,
+   "via": "Hong Kong and Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       960
+      ]
+     ],
+     "price": 960,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
+    }
+   ]
+  },
+  {
+   "code": "MIX",
+   "name": "Cathay Pacific and Malaysia Airlines",
+   "dep": "2027-05-29",
+   "ret": "2027-06-17",
+   "apt": "Heathrow",
+   "out": "17:00",
+   "arr": "00:40",
+   "plus": 2,
+   "mins": 1480,
+   "stops": 2,
+   "via": "Hong Kong and Kuala Lumpur",
+   "offers": [
+    {
+     "src": "Google Flights",
+     "log": [
+      [
+       "2026-12-31 16:06",
+       960
+      ]
+     ],
+     "price": 960,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2026-12-31",
+     "note": "Lowest with any return that day"
     }
    ]
   }
