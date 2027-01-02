@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T23:43:54.443Z",
+ "checked": "2027-01-02T13:49:09.234Z",
  "route": "LON-BKI",
  "dep": "2027-05-29",
  "ret": "2027-06-17",
@@ -67,12 +67,16 @@
       [
        "2027-01-01 23:43",
        586
+      ],
+      [
+       "2027-01-02 13:49",
+       587
       ]
      ],
-     "price": 586,
+     "price": 587,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -110,12 +114,16 @@
       [
        "2026-12-31 16:09",
        512
+      ],
+      [
+       "2027-01-02 13:49",
+       571
       ]
      ],
-     "price": 512,
+     "price": 571,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2026-12-31",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -156,12 +164,16 @@
       [
        "2027-01-01 23:43",
        621
+      ],
+      [
+       "2027-01-02 13:49",
+       622
       ]
      ],
-     "price": 621,
+     "price": 622,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     },
     {
@@ -178,12 +190,16 @@
       [
        "2027-01-01 15:01",
        552
+      ],
+      [
+       "2027-01-02 13:49",
+       553
       ]
      ],
-     "price": 552,
+     "price": 553,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -208,12 +224,16 @@
       [
        "2027-01-01 15:01",
        553
+      ],
+      [
+       "2027-01-02 13:49",
+       554
       ]
      ],
-     "price": 553,
+     "price": 554,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -238,12 +258,16 @@
       [
        "2027-01-01 15:01",
        772
+      ],
+      [
+       "2027-01-02 13:49",
+       703
       ]
      ],
-     "price": 772,
+     "price": 703,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -350,12 +374,16 @@
       [
        "2027-01-01 15:01",
        1436
+      ],
+      [
+       "2027-01-02 13:49",
+       1437
       ]
      ],
-     "price": 1436,
+     "price": 1437,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -372,12 +400,16 @@
       [
        "2027-01-01 15:01",
        621
+      ],
+      [
+       "2027-01-02 13:49",
+       622
       ]
      ],
-     "price": 621,
+     "price": 622,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -394,12 +426,16 @@
       [
        "2027-01-01 15:01",
        606
+      ],
+      [
+       "2027-01-02 13:49",
+       613
       ]
      ],
-     "price": 606,
+     "price": 613,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -416,12 +452,16 @@
       [
        "2027-01-01 15:01",
        606
+      ],
+      [
+       "2027-01-02 13:49",
+       613
       ]
      ],
-     "price": 606,
+     "price": 613,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -438,12 +478,258 @@
       [
        "2027-01-01 15:01",
        1121
+      ],
+      [
+       "2027-01-02 13:49",
+       1122
       ]
      ],
-     "price": 1121,
+     "price": 1122,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Booking.com",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       572
+      ]
+     ],
+     "price": 572,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Carlton Leisure",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       551
+      ]
+     ],
+     "price": 551,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Trip.com",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       573
+      ]
+     ],
+     "price": 573,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Expedia",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       736
+      ]
+     ],
+     "price": 736,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "lastminute.com",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       570
+      ]
+     ],
+     "price": 570,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Mytrip",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       553
+      ]
+     ],
+     "price": 553,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Gotogate",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       553
+      ]
+     ],
+     "price": 553,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Flightnetwork",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       553
+      ]
+     ],
+     "price": 553,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "Travel Up",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       597
+      ]
+     ],
+     "price": 597,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "wego",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       622
+      ]
+     ],
+     "price": 622,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
+     "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
+     "back": {
+      "bout": "01:45",
+      "barr": "19:20",
+      "bplus": 0,
+      "bmins": 1475,
+      "bstops": 1,
+      "bvia": "Guangzhou"
+     }
+    },
+    {
+     "src": "BudgetAir",
+     "log": [
+      [
+       "2027-01-02 13:49",
+       578
+      ]
+     ],
+     "price": 578,
+     "cur": "GBP",
+     "pax": 1,
+     "seen": "2027-01-02",
      "note": "Seen on Google Flights with the 01:45 return, landing 19:20",
      "back": {
       "bout": "01:45",
@@ -531,12 +817,16 @@
       [
        "2027-01-01 23:43",
        586
+      ],
+      [
+       "2027-01-02 13:49",
+       587
       ]
      ],
-     "price": 586,
+     "price": 587,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     },
     {
@@ -885,12 +1175,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -958,12 +1252,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1011,12 +1309,16 @@
       [
        "2027-01-01 23:43",
        718
+      ],
+      [
+       "2027-01-02 13:49",
+       719
       ]
      ],
-     "price": 718,
+     "price": 719,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1064,12 +1366,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1117,12 +1423,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1170,12 +1480,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1223,12 +1537,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1276,12 +1594,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1329,12 +1651,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1382,12 +1708,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1435,12 +1765,16 @@
       [
        "2027-01-01 23:43",
        848
+      ],
+      [
+       "2027-01-02 13:49",
+       832
       ]
      ],
-     "price": 848,
+     "price": 832,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1488,12 +1822,16 @@
       [
        "2027-01-01 23:43",
        848
+      ],
+      [
+       "2027-01-02 13:49",
+       832
       ]
      ],
-     "price": 848,
+     "price": 832,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1541,12 +1879,16 @@
       [
        "2027-01-01 23:43",
        853
+      ],
+      [
+       "2027-01-02 13:49",
+       853
       ]
      ],
      "price": 853,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1594,12 +1936,16 @@
       [
        "2027-01-01 23:43",
        853
+      ],
+      [
+       "2027-01-02 13:49",
+       853
       ]
      ],
      "price": 853,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1647,12 +1993,16 @@
       [
        "2027-01-01 23:43",
        853
+      ],
+      [
+       "2027-01-02 13:49",
+       853
       ]
      ],
      "price": 853,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -1700,12 +2050,16 @@
       [
        "2027-01-01 23:43",
        853
+      ],
+      [
+       "2027-01-02 13:49",
+       853
       ]
      ],
      "price": 853,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -2003,12 +2357,16 @@
       [
        "2027-01-01 23:43",
        830
+      ],
+      [
+       "2027-01-02 13:49",
+       830
       ]
      ],
      "price": 830,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -2044,12 +2402,16 @@
       [
        "2027-01-01 23:43",
        848
+      ],
+      [
+       "2027-01-02 13:49",
+       832
       ]
      ],
-     "price": 848,
+     "price": 832,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -2081,12 +2443,16 @@
       [
        "2027-01-01 23:43",
        926
+      ],
+      [
+       "2027-01-02 13:49",
+       926
       ]
      ],
      "price": 926,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -2110,12 +2476,16 @@
       [
        "2027-01-01 23:43",
        973
+      ],
+      [
+       "2027-01-02 13:49",
+       974
       ]
      ],
-     "price": 973,
+     "price": 974,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -2139,12 +2509,16 @@
       [
        "2027-01-01 23:43",
        973
+      ],
+      [
+       "2027-01-02 13:49",
+       974
       ]
      ],
-     "price": 973,
+     "price": 974,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
@@ -2168,12 +2542,16 @@
       [
        "2027-01-01 23:43",
        989
+      ],
+      [
+       "2027-01-02 13:49",
+       990
       ]
      ],
-     "price": 989,
+     "price": 990,
      "cur": "GBP",
      "pax": 1,
-     "seen": "2027-01-01",
+     "seen": "2027-01-02",
      "note": "Lowest with any return that day"
     }
    ]
